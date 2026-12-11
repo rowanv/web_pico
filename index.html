@@ -10,7 +10,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="theme-industrial">
+<body>
+  <!-- Solid Dark Top Bar matching the Hero -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#" class="brand-mark">
@@ -23,7 +24,9 @@
       <nav class="main-nav">
         <a href="#why" data-i18n="nav.why">Why It Matters</a>
         <a href="#optimize" data-i18n="nav.optimize">What We Optimize</a>
+        <a href="#now" data-i18n="nav.now">The Time Is Now</a>
         <a href="#how" data-i18n="nav.how">How It Works</a>
+        <a href="#numbers" data-i18n="nav.numbers">Numbers</a>
       </nav>
 
       <div class="header-actions">
@@ -42,45 +45,42 @@
     <section class="hero">
       <div class="container hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="hero.eyebrow">Automated Energy Scheduling for Greenhouses &amp; Cold Storage</p>
+          <p class="eyebrow" data-i18n="hero.eyebrow">Automated Energy Scheduling · Greenhouses &amp; Cold Storage</p>
           <h1 data-i18n="hero.title">Optimizing electricity-intensive logistics for cheaper energy bills.</h1>
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            European electricity prices swing dramatically throughout the day—often jumping 3x to 7x between midday solar lows and evening peaks. picopower automatically schedules pumping, heating, lighting, and refrigeration around real-time market prices without disrupting crop targets or cold-chain temperatures.
+          <p class="hero-subtitle" data-i18n-html="hero.subtitle_html">
+            European wholesale electricity prices swing <strong class="hero-stat-emphasis">3x to 7x</strong> within a single day. picopower automatically aligns pumping, heating, lighting, and cooling with real-time 15-minute prices—keeping crop targets and cold-chain temperatures untouched.
           </p>
+          <div id="hero-pills" class="hero-pills"></div>
           <div class="cta-row">
             <a href="#contact" class="btn-primary" data-i18n="hero.primary_cta">Request a Site &amp; Tariff Check</a>
-            <a href="#why" class="btn-secondary" data-i18n="hero.secondary_cta">Why Electric Price Spikes Hurt</a>
+            <a href="#why" class="btn-secondary" data-i18n="hero.secondary_cta">Why Price Swings Hurt</a>
           </div>
         </div>
 
-        <!-- Minimalist 24h Intraday Price / Duck Curve Graphic -->
+        <!-- 24h Spot Curve Card -->
         <aside class="hero-visual" aria-label="Intraday wholesale electricity curve">
           <div class="curve-card">
             <div class="curve-header">
-              <span class="mono-tag">15-MIN SPOT CURVE · 00:00 — 24:00</span>
-              <span class="mono-tag accent-text">€/MWh</span>
+              <span class="mono-tag" data-i18n="hero.curve_header_left">24H SPOT PRICE CURVE · 15-MIN INTERVALS</span>
+              <span class="mono-tag accent-text" data-i18n="hero.curve_header_right">€/MWh</span>
             </div>
             <svg class="curve-svg" viewBox="0 0 360 150" fill="none">
-              <!-- Subtle grid lines -->
               <line x1="16" y1="30" x2="344" y2="30" class="grid-line" />
               <line x1="16" y1="75" x2="344" y2="75" class="grid-line" />
               <line x1="16" y1="120" x2="344" y2="120" class="grid-line" />
-              <!-- Midday optimal window highlight -->
               <rect x="115" y="20" width="95" height="108" rx="4" class="trough-zone" />
-              <!-- Spot price curve -->
               <path d="M 16 82 C 55 82, 75 56, 100 66 C 125 76, 138 116, 165 116 C 192 116, 208 88, 232 54 C 254 22, 274 22, 294 46 C 312 68, 328 80, 344 82" class="price-path" />
-              <!-- Markers -->
               <circle cx="165" cy="116" r="4.5" class="dot-low" />
               <circle cx="268" cy="24" r="4.5" class="dot-peak" />
             </svg>
             <div class="curve-legend">
               <div class="legend-item">
                 <span class="swatch swatch-low"></span>
-                <span data-i18n="hero.curve_low">Midday solar trough (run pumps &amp; pre-cool)</span>
+                <span data-i18n="hero.curve_low">Midday solar trough — run pumps &amp; pre-cool</span>
               </div>
               <div class="legend-item">
                 <span class="swatch swatch-peak"></span>
-                <span data-i18n="hero.curve_peak">Evening price spike (coast safely)</span>
+                <span data-i18n="hero.curve_peak">Evening price surge — coast safely on stored inertia</span>
               </div>
             </div>
           </div>
@@ -88,63 +88,120 @@
       </div>
     </section>
 
-    <!-- Section 1: Why Electric Price Spikes Hurt -->
+    <!-- Section 01: Why Electric Price Spikes Hurt -->
     <section id="why" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <span class="section-label" data-i18n="why.label">01 / Market Reality</span>
           <h2 data-i18n="why.title">Why electric price spikes are hurting your business</h2>
-          <p class="section-lead" data-i18n="why.lead">
-            Running heavy equipment on a fixed daily clock used to guarantee predictable bills. Today, renewable generation and gas-fired peaks create sharp intraday price swings—and a single uncoordinated surge across overlapping equipment can trigger steep monthly capacity penalties.
-          </p>
+          <p class="section-thesis" data-i18n="why.thesis">Static timers were built for a predictable grid that no longer exists.</p>
         </div>
+
+        <div id="contrast-grid" class="contrast-grid"></div>
         <div id="metrics-grid" class="metrics-grid"></div>
       </div>
     </section>
 
-    <!-- Section 2: What We Optimize -->
+    <!-- Section 02: What We Optimize -->
     <section id="optimize" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-label" data-i18n="optimize.label">02 / Applications</span>
+          <span class="section-label" data-i18n="optimize.label">02 / What We Optimize</span>
           <h2 data-i18n="optimize.title">Built for operations with thermal or water storage headroom.</h2>
           <p class="section-lead" data-i18n="optimize.lead">
-            Facilities that store water, heat, or cold already have built-in scheduling flexibility. picopower coordinates heavy electrical loads behind the meter so they run when electricity is cheapest—while respecting strict operational boundaries.
+            Facilities that store water, heat, or cold already have built-in scheduling flexibility. picopower coordinates heavy loads behind the meter while respecting strict operational boundaries.
           </p>
         </div>
         <div id="verticals-grid" class="verticals-grid"></div>
       </div>
     </section>
 
-    <!-- Section 3: How It Works -->
+    <!-- Section 03: The Time Is Now (96-Hour Reality Check + Sourced Forces) -->
+    <section id="now" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label section-label-dark" data-i18n="now.label">03 / The Time Is Now</span>
+          <h2 class="heading-light" data-i18n="now.title">Has your business adapted to a grid that flips in 96 hours?</h2>
+          <p class="section-lead-dark" data-i18n="now.intro">
+            Geopolitical shocks, rapid renewable growth, and new European market rules mean tomorrow’s electricity curve can look nothing like last week’s. Look at a single week in October 2026:
+          </p>
+        </div>
+
+        <!-- Part A: 96-Hour Visual Comparison -->
+        <div id="timeline-grid" class="timeline-grid"></div>
+
+        <!-- Direct Question Callout -->
+        <blockquote class="callout-question" data-i18n-html="now.question_html">
+          Does your business redo its entire operations within 96 hours to capture negative prices and dodge €240+/MWh surges—or do you want <strong>picopower</strong> constantly working in the background to run your processes when power is cheapest?
+        </blockquote>
+
+        <!-- Part B: 4 Sourced Market Forces -->
+        <h3 class="forces-heading" data-i18n="now.forces_heading">Why these swings are the permanent new normal</h3>
+        <div id="forces-grid" class="forces-grid"></div>
+
+        <p class="now-closing" data-i18n="now.closing">
+          We understand the energy markets so you don’t have to—letting you focus on what matters: your business.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 04: How It Works -->
     <section id="how" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <span class="section-label" data-i18n="how.label">03 / Process</span>
+          <span class="section-label" data-i18n="how.label">04 / How It Works</span>
           <h2 data-i18n="how.title">Automated scheduling with local operational safeguards.</h2>
         </div>
         <div id="steps-grid" class="steps-grid"></div>
       </div>
     </section>
 
-    <!-- Section 4: Credibility & Contact -->
-    <section id="contact" class="section">
+    <!-- Section 05: Real-World Numbers -->
+    <section id="numbers" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label" data-i18n="numbers.label">05 / Real-World Numbers</span>
+          <h2 data-i18n="numbers.title">What automated scheduling looks like on a real electricity bill.</h2>
+          <p class="section-lead" data-i18n="numbers.lead">
+            Illustrative benchmarks for mid-sized European facilities operating on dynamic wholesale or time-of-use tariffs.
+          </p>
+        </div>
+        <div id="numbers-grid" class="numbers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 06: Team, Ecosystem & Contact -->
+    <section id="contact" class="section section-alt">
       <div class="container split-contact">
         <div class="credibility-col">
-          <span class="section-label" data-i18n="credibility.label">04 / Ecosystem &amp; Pilots</span>
-          <h2 data-i18n="credibility.title">Partnering with pilots, operators, and clean-tech backers.</h2>
+          <span class="section-label" data-i18n="credibility.label">06 / Team, Ecosystem &amp; Contact</span>
+          <h2 data-i18n="credibility.title">Cutting-edge optimization, built by seasoned engineers.</h2>
           <p class="credibility-text" data-i18n="credibility.text">
-            Based in Barcelona and built for 15-minute electricity markets Europe-wide, picopower helps energy-intensive facilities lower operating costs and reduce peak grid strain—starting with low-friction, zero-CapEx pilot deployments.
+            picopower is built using cutting-edge optimization technology by an MIT-educated founder alongside a team that has solved large-scale optimization problems at Pinterest, Twitter, the Inter-American Development Bank, and Amazon.
+          </p>
+          <div id="pedigree-row" class="pedigree-row"></div>
+          <p class="credibility-subtext" data-i18n="credibility.subtext">
+            Based in Barcelona and built for 15-minute electricity markets Europe-wide, we partner with commercial operators, cooperatives, and clean-tech backers—starting with low-friction, zero-CapEx pilot deployments.
           </p>
           <div id="credibility-tags" class="tags-row"></div>
+
+          <!-- Anti-Scraping Direct Email Box -->
+          <div class="direct-email-box">
+            <span class="direct-label" data-i18n="contact.direct_label">Direct email:</span>
+            <span class="direct-email" data-i18n="contact.obfuscated_email">hello [at] picopower [dot] co</span>
+            <div class="email-btn-group">
+              <button type="button" class="copy-btn" onclick="openEmailClient()" data-i18n="contact.email_btn">Email Us</button>
+              <button type="button" id="copy-email-btn" class="copy-btn" onclick="copyEmail()" data-i18n="contact.copy_btn">Copy</button>
+            </div>
+          </div>
         </div>
 
         <div class="form-col">
           <h3 data-i18n="contact.title">Start a Conversation</h3>
           <p class="form-sub" data-i18n="contact.subtitle">
-            Reach out to discuss a 15-minute site &amp; tariff check, pilot deployment, or R&amp;D partnership.
+            Reach out for a 15-minute site &amp; tariff check, pilot deployment, or R&amp;D collaboration.
           </p>
-          <!-- Replace YOUR_FORM_ID with your Formspree ID -->
+          <!-- Replace YOUR_FORM_ID with a Formspree.io ID once ready -->
           <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
             <input type="text" name="name" data-i18n-placeholder="contact.name_placeholder" placeholder="Your Name" required />
             <input type="email" name="email" data-i18n-placeholder="contact.email_placeholder" placeholder="Work Email" required />
@@ -159,7 +216,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span data-i18n="footer">© 2026 picopower. All rights reserved. · Barcelona, Spain</span>
+      <span data-i18n="footer">© 2026 picopower · Barcelona, Spain</span>
+      <button type="button" class="footer-email-btn" onclick="openEmailClient()" data-i18n="contact.obfuscated_email">hello [at] picopower [dot] co</button>
     </div>
   </footer>
 

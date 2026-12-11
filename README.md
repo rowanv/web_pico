@@ -1,11 +1,13 @@
-# web_pico
+# picopower Website (Bilingual EN / ES)
 
+Static, zero-build website for **picopower** (`picopower.co`), deployed via GitHub Pages.
 
-## updating copy
-`content.js` can be updated, make note of the `en` and `es` fields, each of which update the respective language copy within the webpage templates. 
+## Structure
+- `index.html` — Semantic 6-section layout + 24-hour spot curve SVG
+- `styles.css` — Industrial clean-tech theme with solid black header and dark-contrast volatility section
+- `content.js` — Single-source English (`en`) and idiomatic Spanish (`es`) copy dictionary
+- `app.js` — Browser-priority language renderer + anti-scraping dynamic email assembly
+- `CNAME` — Custom domain (`picopower.co`)
 
-## Local Preview
-```bash
-python3 -m http.server 8000
-```
-then access the server at `http://localhost:8000`.
+## Editing Copy
+Open `content.js` and edit any text string under `en` or `es`. Both languages update automatically.
