@@ -1,1 +1,1 @@
-# web_picopower
+# web_pico
