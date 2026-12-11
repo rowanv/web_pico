@@ -1,4 +1,4 @@
-/* picopower — Industrial Clean-Tech Theme (v4) */
+/* picopower — Industrial Clean-Tech Theme (v5) */
 :root {
   --bg: #ffffff;
   --alt-bg: #f4f6f8;
@@ -568,7 +568,7 @@ body {
   color: var(--text);
 }
 
-/* Section 06: Team, Logo Strip & Contact */
+/* Section 06: Team, Logo Grid & Contact */
 .split-contact {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -584,7 +584,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--muted);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 .logo-strip {
   display: grid;
@@ -592,7 +592,6 @@ body {
   gap: 12px;
   margin-bottom: 24px;
 }
-
 .org-logo {
   display: flex;
   align-items: center;
@@ -606,17 +605,28 @@ body {
   color: #1e293b;
   transition: border-color 0.15s ease, color 0.15s ease;
 }
-
 .org-logo:hover {
   border-color: #94a3b8;
   color: #0f172a;
 }
-
 .org-logo svg {
-  height: 38px;
+  height: 36px;
   width: auto;
   max-width: 100%;
   display: block;
+}
+.org-logo img {
+  max-height: 36px;
+  max-width: 100%;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.1);
+  opacity: 0.85;
+  transition: opacity 0.15s ease;
+}
+.org-logo:hover img {
+  opacity: 1;
 }
 
 .tags-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
@@ -731,4 +741,3 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
