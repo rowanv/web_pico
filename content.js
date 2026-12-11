@@ -62,7 +62,7 @@ const SITE_COPY = {
         },
         {
           value: "15-min",
-          label: "Settlement Speed",
+          label: "Market Speed",
           text: "The speed with which European market prices change—meaning manually set timers miss rapid weather-driven price drops, and activity can become cost-prohibitive in seconds."
         },
         {
@@ -189,7 +189,7 @@ const SITE_COPY = {
       ]
     },
     numbers: {
-      label: "05 / Real-World Numbers",
+      label: "05 / Example",
       title: "What automated scheduling looks like on a real electricity bill.",
       lead: "Illustrative benchmarks for mid-sized European facilities operating on dynamic wholesale or time-of-use tariffs.",
       cases: [
@@ -219,10 +219,10 @@ const SITE_COPY = {
     },
     credibility: {
       label: "06 / Team, Ecosystem & Contact",
-      title: "Cutting-edge optimization, built by seasoned engineers.",
-      text: "picopower is built using cutting-edge optimization technology by an MIT-educated founder alongside a team that has solved large-scale optimization problems at Pinterest, Twitter, the Inter-American Development Bank, and Amazon.",
+      title: "Cutting-edge optimization, built by a team you can trust.",
+      text: "picopower is built using cutting-edge optimization technology by a founder who is an MIT grad, alongside a team that has solved large-scale optimization problems at cutting-edge companies.",
+      logos_label: "Team background & experience:",
       subtext: "Based in Barcelona and built for 15-minute electricity markets Europe-wide, we partner with commercial operators, cooperatives, and clean-tech backers—starting with low-friction, zero-CapEx pilot deployments.",
-      pedigree: ["MIT", "Pinterest", "Twitter", "Inter-American Development Bank", "Amazon"],
       tags: [
         "15-Min European Markets",
         "Zero-CapEx Pilots",
@@ -259,7 +259,7 @@ const SITE_COPY = {
       optimize: "Qué optimizamos",
       now: "El momento es ahora",
       how: "Cómo funciona",
-      numbers: "Cifras reales",
+      numbers: "Ejemplos",
       cta: "Contacto"
     },
     hero: {
@@ -304,7 +304,7 @@ const SITE_COPY = {
         {
           value: "15-min",
           label: "Velocidad del mercado",
-          text: "El ritmo al que cambian las liquidaciones eléctricas en Europa: los temporizadores manuales pierden bajadas bruscas por clima y operar puede volverse prohibitivo en segundos."
+          text: "El ritmo al que cambian los precios en el mercado europeo: los temporizadores manuales pierden bajadas bruscas por clima y operar puede volverse prohibitivo en segundos."
         },
         {
           value: "15–30%",
@@ -430,7 +430,7 @@ const SITE_COPY = {
       ]
     },
     numbers: {
-      label: "05 / Cifras reales",
+      label: "05 / Ejemplos",
       title: "Qué supone la programación automatizada en una factura real.",
       lead: "Ejemplos orientativos de instalaciones europeas de tamaño medio operando con tarifas dinámicas o indexadas al mercado mayorista.",
       cases: [
@@ -460,10 +460,10 @@ const SITE_COPY = {
     },
     credibility: {
       label: "06 / Equipo, ecosistema y contacto",
-      title: "Tecnología de optimización de vanguardia, construida por ingenieros expertos.",
-      text: "picopower emplea tecnología de optimización puntera desarrollada por un fundador formado en el MIT junto a profesionales que han resuelto problemas de optimización a gran escala en Pinterest, Twitter, el Banco Interamericano de Desarrollo y Amazon.",
+      title: "Tecnología de optimización de vanguardia, construida por un equipo de confianza.",
+      text: "picopower emplea tecnología de optimización puntera desarrollada por un fundador graduado del MIT junto a un equipo que ha resuelto problemas de optimización a gran escala en empresas tecnológicas de referencia.",
+      logos_label: "Trayectoria y experiencia del equipo:",
       subtext: "Con sede en Barcelona y diseñado para los mercados eléctricos de 15 minutos en toda Europa, colaboramos con operadores, cooperativas e inversores clean-tech empezando con pilotos sin CapEx inicial.",
-      pedigree: ["MIT", "Pinterest", "Twitter", "Banco Interamericano de Desarrollo", "Amazon"],
       tags: [
         "Mercados europeos 15-min",
         "Pilotos sin CapEx",

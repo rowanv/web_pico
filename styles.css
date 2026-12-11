@@ -1,4 +1,4 @@
-/* picopower — Industrial Clean-Tech Theme (v3) */
+/* picopower — Industrial Clean-Tech Theme (v4) */
 :root {
   --bg: #ffffff;
   --alt-bg: #f4f6f8;
@@ -26,9 +26,7 @@
   --curve-grid: #1e293b;
   --trough-fill: rgba(16, 185, 129, 0.14);
   --low-dot: #10b981;
-  --low-bg: rgba(16, 185, 129, 0.1);
   --peak-dot: #ef4444;
-  --peak-bg: rgba(239, 68, 68, 0.1);
 
   --radius: 6px;
   --radius-lg: 10px;
@@ -511,7 +509,7 @@ body {
 .step-item h3 { font-size: 1.14rem; margin-bottom: 10px; letter-spacing: -0.02em; }
 .step-item p { color: var(--muted); font-size: 0.94rem; }
 
-/* Section 05: Real-World Numbers */
+/* Section 05: Example */
 .numbers-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -570,30 +568,57 @@ body {
   color: var(--text);
 }
 
-/* Section 06: Team, Pedigree & Contact */
+/* Section 06: Team, Logo Strip & Contact */
 .split-contact {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 48px;
   align-items: start;
 }
-.credibility-text { color: var(--text); font-size: 1.02rem; font-weight: 500; margin-bottom: 16px; }
+.credibility-text { color: var(--text); font-size: 1.02rem; font-weight: 500; margin-bottom: 18px; }
 .credibility-subtext { color: var(--muted); font-size: 0.96rem; margin-bottom: 20px; }
-.pedigree-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
-}
-.pedigree-chip {
+
+.logos-label {
   font-family: "JetBrains Mono", monospace;
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 5px 11px;
-  border-radius: var(--radius);
-  background: #0f172a;
-  color: #f8fafc;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 10px;
 }
+.logo-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.org-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 76px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: #1e293b;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.org-logo:hover {
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.org-logo svg {
+  height: 38px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+}
+
 .tags-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 .pill-tag {
   font-family: "JetBrains Mono", monospace;
@@ -700,3 +725,10 @@ body {
   .case-savings { text-align: left; }
   .main-nav { display: none; }
 }
+
+@media (max-width: 520px) {
+  .logo-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+

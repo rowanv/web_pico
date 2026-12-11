@@ -168,7 +168,7 @@
         .join("");
     }
 
-    // Section 05: Real-World Numbers
+    // Section 05: Example Benchmarks
     const casesEl = document.getElementById("numbers-grid");
     if (casesEl) {
       casesEl.innerHTML = t.numbers.cases
@@ -198,14 +198,6 @@
             </dl>
           </article>`
         )
-        .join("");
-    }
-
-    // Section 06: Team Pedigree Strip
-    const pedigreeEl = document.getElementById("pedigree-row");
-    if (pedigreeEl) {
-      pedigreeEl.innerHTML = t.credibility.pedigree
-        .map((org) => `<span class="pedigree-chip">${org}</span>`)
         .join("");
     }
 
